@@ -1,52 +1,52 @@
-## Step 3: Create an issue and pull request to improve project management processes
+## 3단계: 프로젝트 관리 프로세스 개선을 위한 이슈 및 Pull Request 생성
 
-In this step, you will practice iterative process improvement by:
+이 단계에서는 반복적인 프로세스 개선을 연습합니다:
 
-1. Creating a GitHub issue using an issue template to document needed improvements to personas/roles in project management processes
-2. Using GitHub Copilot's coding agent to automatically create a pull request that implements these improvements
+1. 이슈 템플릿을 사용하여 프로젝트 관리 프로세스의 페르소나/역할에 대한 개선 사항을 문서화하는 GitHub 이슈 생성
+2. GitHub Copilot의 코딩 에이전트를 사용하여 이러한 개선 사항을 구현하는 Pull Request 자동 생성
 
-This demonstrates a complete improvement workflow: identify gaps (issue) → implement solutions (pull request) → maintain traceability (linked in Copilot Space).
+이것은 완전한 개선 워크플로우를 보여줍니다: 갭 식별 (이슈) → 솔루션 구현 (Pull Request) → 추적 가능성 유지 (Copilot Space에 연결).
 
-### 📖 Theory: Iterative Process Improvement
+### 📖 이론: 반복적 프로세스 개선
 
-Effective process evolution follows a lightweight cycle:
+효과적인 프로세스 발전은 가벼운 주기를 따릅니다:
 
-- Review current documentation and execution reality
-- Identify gaps, ambiguities, or missing personas/roles
-- Record the need as a structured issue (problem statement + rationale)
-- Design and implement improvements (docs, templates, checklists) in a PR
-- Communicate changes via clear descriptions and linked artifacts
-- Measure adoption and revisit as new insights emerge
+- 현재 문서와 실제 실행 상황 검토
+- 갭, 모호성, 또는 누락된 페르소나/역할 식별
+- 필요 사항을 구조화된 이슈로 기록 (문제 설명 + 근거)
+- PR에서 개선 사항 설계 및 구현 (문서, 템플릿, 체크리스트)
+- 명확한 설명과 연결된 아티팩트를 통한 변경 사항 전달
+- 채택 상황 측정 및 새로운 인사이트 발생 시 재검토
 
 > [!IMPORTANT]
-> If you are using a Copilot free plan or are concerned with impacting premium usage quotas, use a **0x** model or **Auto** if available. These models do not consume premium request units. For more information, see [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans) and [Copilot Requests](https://docs.github.com/en/copilot/concepts/billing/copilot-requests).
+> Copilot 무료 플랜을 사용 중이거나 프리미엄 사용량 할당에 영향을 우려하는 경우, 가능하다면 **0x** 모델 또는 **Auto**를 사용하세요. 이 모델들은 프리미엄 요청 단위를 소비하지 않습니다. 자세한 내용은 [GitHub Copilot 플랜](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans)과 [Copilot 요청](https://docs.github.com/en/copilot/concepts/billing/copilot-requests)을 참조하세요.
 
-### ⌨️ Activity: Attach an issue template and create an issue for process improvements
+### ⌨️ 활동: 이슈 템플릿 첨부 및 프로세스 개선용 이슈 생성
 
-   <img width="50%" alt="copilot-spaces-yours" src="../images/copilot-spaces-yours.png" />
+   <img width="50%" alt="copilot-spaces-yours" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-yours.png" />
 
-1. Add your files from the repository to the conversation by clicking on <img width="5%" alt="add-files-plus" src="../images/add-files-plus.png" /> and selecting the option to add **Files**:
+1. <img width="5%" alt="add-files-plus" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-files-plus.png" /> 을 클릭하고 **Files** 옵션을 선택하여 리포지토리의 파일을 대화에 추가합니다:
 
-   <img width="50%" alt="copilot-spaces-chat-plus" src="../images/copilot-spaces-chat-plus.png" />
-   <img width="30%" alt="add-files" src="../images/add-files.png" />
+   <img width="50%" alt="copilot-spaces-chat-plus" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-chat-plus.png" />
+   <img width="30%" alt="add-files" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-files.png" />
 
-1. Select your repository or copy and paste the repository name in the search bar to find it:
+1. 리포지토리를 선택하거나 검색창에 리포지토리 이름을 복사하여 붙여넣습니다:
 
    > ```text
    > {{full_repo_name}}
    > ```
 
-   <img width="40%" alt="add-sources-repository" src="../images/add-sources-repository.png" />
+   <img width="40%" alt="add-sources-repository" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-sources-repository.png" />
 
-1. Select the issue template to this new Copilot Space conversation.
+1. 새 Copilot Space 대화에 이슈 템플릿을 선택합니다.
 
    `.github/ISSUE_TEMPLATE/add-update-content-to-process-docs.yml`
 
-     <img width="30%" alt="add-issue-template" src="../images/add-issue-template.png" />
+     <img width="30%" alt="add-issue-template" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-issue-template.png" />
 
-1. Start a new conversation in the Copilot Space and use the following prompt to create an issue that identifies gaps in the project management processes documentation related to personas/roles and outlines needed improvements. Make sure to reference the attached issue template in your prompt.
+1. Copilot Space에서 새 대화를 시작하고, 다음 프롬프트를 사용하여 프로젝트 관리 프로세스 문서의 페르소나/역할 관련 갭을 식별하고 필요한 개선 사항을 요약하는 이슈를 생성합니다. 첨부된 이슈 템플릿을 프롬프트에 참조하세요.
 
-   <img width="40%" alt="copilot-spaces-chat" src="../images/copilot-spaces-chat.png" />
+   <img width="40%" alt="copilot-spaces-chat" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-chat.png" />
 
   > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
   >
@@ -62,45 +62,45 @@ Effective process evolution follows a lightweight cycle:
   > ```
 
    <details>
-   <summary> 📷 Show screenshot of the issue draft</summary>
+   <summary> 📷 이슈 초안 스크린샷 보기</summary>
 
-   <img width="50%" alt="personas-roles-issue-draft" src="../images/personas-roles-issue-draft.png" />
+   <img width="50%" alt="personas-roles-issue-draft" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/personas-roles-issue-draft.png" />
 
    </details>
-   You can copy or open the link in a new tab to see the newly created issue
+   링크를 복사하거나 새 탭에서 열어 새로 생성된 이슈를 확인할 수 있습니다
 
    <details>
-   <summary> 📷 Show screenshot of the created issue</summary>
+   <summary> 📷 생성된 이슈 스크린샷 보기</summary>
 
-   <img width="50%" alt="personas-roles-issue-created" src="../images/personas-roles-issue-created.png" />
+   <img width="50%" alt="personas-roles-issue-created" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/personas-roles-issue-created.png" />
 
    </details>
 
-### ⌨️ Activity: Attach an issue and create a Pull Request
+### ⌨️ 활동: 이슈 첨부 및 Pull Request 생성
 
-_Use the following prompt in the current Copilot Space conversation:_
+_현재 Copilot Space 대화에서 다음 프롬프트를 사용하세요:_
 
-In the same Copilot Space conversation do the following:
+동일한 Copilot Space 대화에서 다음을 수행합니다:
 
-1. In this activity we will attach the issue you created in the previous activity
-2. This will assign the issue to the coding agent to create a pull request with an update to our personas/roles document in the `docs/` folder
-3. Copy and paste the URL for the issue that we created in the previous activity.
+1. 이 활동에서는 이전 활동에서 생성한 이슈를 첨부합니다
+2. 이슈를 코딩 에이전트에 할당하여 `docs/` 폴더의 페르소나/역할 문서를 업데이트하는 Pull Request를 생성합니다
+3. 이전 활동에서 생성한 이슈의 URL을 복사하여 붙여넣습니다.
 
 > [!NOTE]
-> Make sure the issue below matches the issue you want to attach
-> Hit **\<SHIFT\> + \<ENTER\>** so you don't start Copilot working on the conversation
+> 아래 이슈가 첨부하려는 이슈와 일치하는지 확인하세요
+> Copilot이 대화를 시작하지 않도록 **\<SHIFT\> + \<ENTER\>**를 누르세요
 
-   In case the issue is not attached properly, you can also type the issue reference in the conversation:
+   이슈가 제대로 첨부되지 않은 경우, 대화에 이슈 참조를 직접 입력할 수도 있습니다:
 
-   Check issues list: [https://github.com/{{full_repo_name}}/issues](https://github.com/{{full_repo_name}}/issues)
+   이슈 목록 확인: [https://github.com/{{full_repo_name}}/issues](https://github.com/{{full_repo_name}}/issues)
 
    ```text
    @{{full_repo_name}}/issues/#
    ```
 
-   (Example: if your issue is #4, type `@{{full_repo_name}}/issues/4`)
+   (예: 이슈가 #4이면, `@{{full_repo_name}}/issues/4`를 입력합니다)
 
-   <img width="40%" alt="repository-issue-pr-creation" src="../images/repository-issue-pr-creation-step3.png" />
+   <img width="40%" alt="repository-issue-pr-creation" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/repository-issue-pr-creation-step3.png" />
 
    > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
    >
@@ -114,31 +114,31 @@ In the same Copilot Space conversation do the following:
    > - Add {{login}} as a reviewer for this pull request
    > ```
 
-4. **Allow the coding agent**: When prompted, select **Allow** to let the coding agent work on your repository
+4. **코딩 에이전트 허용**: 프롬프트가 나타나면 **Allow**를 선택하여 코딩 에이전트가 리포지토리에서 작업할 수 있도록 합니다
 
-   <img width="50%" alt="copilot-coding-agent-allow" src="../images/copilot-coding-agent-allow.png" />
+   <img width="50%" alt="copilot-coding-agent-allow" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-coding-agent-allow.png" />
 
-5. **Monitor progress**: You should receive a notification that the Copilot coding agent is working on your pull request.
+5. **진행 상황 모니터링**: Copilot 코딩 에이전트가 Pull Request를 작성 중이라는 알림을 받게 됩니다.
 
-   There are two ways you can check the status of the coding agent working on your pull request
+   코딩 에이전트의 진행 상황을 확인하는 두 가지 방법이 있습니다
 
-   #### Option 1: Check Pull Requests in your repository
+   #### 방법 1: 리포지토리에서 Pull Requests 확인
 
-   Go to your repository and click **Pull requests** and select the pull request to see the progress:
+   리포지토리로 이동하여 **Pull requests**를 클릭하고 해당 Pull Request를 선택하여 진행 상황을 확인합니다:
 
-      <img width="70%" alt="pull-requests" src="../images/pull-requests.png" />
+      <img width="70%" alt="pull-requests" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/pull-requests.png" />
 
-   #### Option 2: Check Agent Sessions in your Copilot Space on the left side under Agent sessions
+   #### 방법 2: Copilot Space 왼쪽의 Agent sessions에서 확인
 
-   You can track the progress of the Copilot coding agent and view details on the left side under **Agent sessions**. Click on the session to see details about the tasks being performed by the agent.
+   왼쪽의 **Agent sessions**에서 Copilot 코딩 에이전트의 진행 상황을 추적하고 세부 정보를 확인할 수 있습니다. 세션을 클릭하여 에이전트가 수행하는 작업의 세부 정보를 확인합니다.
 
-      <img width="40%" alt="agent-session" src="../images/agent-sessions-2.png" />
+      <img width="40%" alt="agent-session" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/agent-sessions-2.png" />
 
-   You can get to the pull request that the agent is working on by clicking the link in the session details at the bottom where it says **View pull request**.
+   세션 세부 정보 하단의 **View pull request** 링크를 클릭하여 에이전트가 작업 중인 Pull Request에 접근할 수 있습니다.
 
-      <img width="40%" alt="view-pull-request" src="../images/view-pull-request.png" />
+      <img width="40%" alt="view-pull-request" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/view-pull-request.png" />
 
-6. **Check open pull requests**: We can check pull request status from our **Copilot Space** as well.
+6. **오픈 Pull Request 확인**: **Copilot Space**에서도 Pull Request 상태를 확인할 수 있습니다.
 
    > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
    >
@@ -146,30 +146,30 @@ In the same Copilot Space conversation do the following:
    > check open pull requests
    > ```
 
-   <img width="40%" alt="check-open-prs" src="../images/check-open-prs-3.png" />
+   <img width="40%" alt="check-open-prs" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/check-open-prs-3.png" />
 
 > [!NOTE]
-> The coding agent typically takes 5-15 minutes to complete the work. If you want to track the work that the Copilot coding agent is doing from within the pull request, click **View session** <img width="10%" alt="view-session" src="../images/view-session.png" /> to watch the progress if desired.
+> 코딩 에이전트는 일반적으로 작업을 완료하는 데 5-15분이 걸립니다. Pull Request 내에서 Copilot 코딩 에이전트가 수행하는 작업을 추적하려면 **View session** <img width="10%" alt="view-session" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/view-session.png" /> 을 클릭하여 진행 상황을 실시간으로 확인할 수 있습니다.
 
-7. **Review and merge**: Once the pull request is ready:
+7. **리뷰 및 머지**: Pull Request가 준비되면:
 
-   a. **Submit review**: Leave a comment (optional), click **Approve**, then **Submit review**
+   a. **리뷰 제출**: 댓글을 남기고(선택사항), **Approve**를 클릭한 후 **Submit review**를 누릅니다
 
-      <img width="70%" alt="add-review" src="../images/add-review.png" />
+      <img width="70%" alt="add-review" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-review.png" />
 
-      <img width="50%" alt="submit-review" src="../images/submit-review.png" />
+      <img width="50%" alt="submit-review" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/submit-review.png" />
 
-   b. **Merge**: Select **Ready for review**, then **Merge pull request** and **Confirm merge**
+   b. **머지**: **Ready for review**를 선택한 후, **Merge pull request**를 클릭하고 **Confirm merge**를 누릅니다
 
-      <img width="50%" alt="ready-for-review" src="../images/ready-for-review.png" />
-      <img width="50%" alt="merge-pull-request" src="../images/merge-pull-request.png" />
+      <img width="50%" alt="ready-for-review" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/ready-for-review.png" />
+      <img width="50%" alt="merge-pull-request" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/merge-pull-request.png" />
 
 <details>
-<summary>Having trouble? 🤷</summary>
+<summary>문제가 있나요? 🤷</summary>
 
-- Focus on the most impactful improvements identified in your analysis
-- Consider adding templates, checklists, or clarifying existing processes
-- Common improvements include: role clarification, communication protocols, decision-making frameworks
-- Even small improvements like adding examples or clarifying steps can be valuable
+- 분석에서 식별된 가장 영향력 있는 개선 사항에 집중하세요
+- 템플릿, 체크리스트 추가 또는 기존 프로세스 명확화를 고려하세요
+- 일반적인 개선 사항에는 역할 명확화, 커뮤니케이션 프로토콜, 의사결정 프레임워크가 포함됩니다
+- 예시 추가나 단계 명확화 같은 작은 개선도 가치가 있습니다
 
 </details>

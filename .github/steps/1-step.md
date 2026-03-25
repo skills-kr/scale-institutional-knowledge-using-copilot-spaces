@@ -1,55 +1,55 @@
-## Step 1: Create and prime your Copilot Space
+## 1단계: Copilot Space 생성 및 초기 설정
 
-In this step you will establish a Copilot Space and give it the minimum context it needs to act as a project management knowledge hub for OctoAcme.
+이 단계에서는 Copilot Space를 만들고, OctoAcme의 프로젝트 관리 지식 허브로 활용할 수 있도록 최소한의 컨텍스트를 제공합니다.
 
-### How does using Spaces affect my usage?
+### Spaces 사용이 사용량에 미치는 영향은?
 
-Questions you submit in a space count as Copilot Chat requests.
+Space에서 제출하는 질문은 Copilot Chat 요청으로 계산됩니다.
 
-- If you're a Copilot Free user, this usage counts toward your monthly chat limit.
-- If you use Spaces with a premium model, this usage counts toward your premium usage quota. Every question you submit to a premium model counts as one premium request, multiplied by the model's multiplier. For information about the multipliers applied to each model, see [Requests in GitHub Copilot](https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/understanding-and-managing-requests-in-copilot#model-multipliers).
+- Copilot Free 사용자인 경우, 이 사용량은 월별 채팅 한도에 포함됩니다.
+- 프리미엄 모델과 함께 Spaces를 사용하는 경우, 프리미엄 사용량 할당에 포함됩니다. 프리미엄 모델에 제출하는 각 질문은 모델의 배율로 곱해진 하나의 프리미엄 요청으로 계산됩니다. 각 모델에 적용되는 배율에 대한 자세한 내용은 [GitHub Copilot의 요청](https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/understanding-and-managing-requests-in-copilot#model-multipliers)을 참조하세요.
 
-- [Use Copilot Spaces](https://docs.github.com/en/copilot/how-tos/provide-context/use-copilot-spaces/)
+- [Copilot Spaces 사용하기](https://docs.github.com/en/copilot/how-tos/provide-context/use-copilot-spaces/)
 
-### 📖 Theory: Using Copilot Spaces as a Knowledge Hub
+### 📖 이론: Copilot Spaces를 지식 허브로 활용하기
 
-GitHub Copilot Spaces enables teams to centralize and democratize organizational knowledge by providing a collaborative environment for storing, searching, and refining process documentation. By connecting your repository as a source, Copilot Spaces can index your documentation and issue templates, making them easily accessible and actionable for all team members. This approach reduces single-person dependency risk, accelerates onboarding, and ensures that project management processes are consistent and repeatable.
+GitHub Copilot Spaces는 프로세스 문서를 저장, 검색 및 정제할 수 있는 협업 환경을 제공하여 팀이 조직의 지식을 중앙화하고 민주화할 수 있게 합니다. 리포지토리를 소스로 연결하면, Copilot Spaces가 문서와 이슈 템플릿을 인덱싱하여 모든 팀원이 쉽게 접근하고 활용할 수 있게 합니다. 이 접근 방식은 특정 개인 의존도를 줄이고, 온보딩을 가속화하며, 프로젝트 관리 프로세스의 일관성과 반복성을 보장합니다.
 
-To get started, you need access to Copilot Spaces and a GitHub Copilot plan with premium request units. Each prompt in a Space counts toward your usage quota, so be mindful of your plan's limits. For more details, see [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans) and [Copilot Requests](https://docs.github.com/en/copilot/concepts/billing/copilot-requests).
+시작하려면 Copilot Spaces 접근 권한과 프리미엄 요청 단위가 포함된 GitHub Copilot 플랜이 필요합니다. Space에서의 각 프롬프트는 사용량 할당에 포함되므로 플랜의 한도에 주의하세요. 자세한 내용은 [GitHub Copilot 플랜](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans)과 [Copilot 요청](https://docs.github.com/en/copilot/concepts/billing/copilot-requests)을 참조하세요.
 
 > [!IMPORTANT]
-> If you are using a Copilot free plan or are concerned with impacting premium usage quotas, use a **0x** model or **Auto** if available. These models do not consume premium request units. For more information, see [GitHub Copilot plans](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans) and [Copilot Requests](https://docs.github.com/en/copilot/concepts/billing/copilot-requests).
+> Copilot 무료 플랜을 사용 중이거나 프리미엄 사용량 할당에 영향을 우려하는 경우, 가능하다면 **0x** 모델 또는 **Auto**를 사용하세요. 이 모델들은 프리미엄 요청 단위를 소비하지 않습니다. 자세한 내용은 [GitHub Copilot 플랜](https://docs.github.com/en/copilot/get-started/plans#comparing-copilot-plans)과 [Copilot 요청](https://docs.github.com/en/copilot/concepts/billing/copilot-requests)을 참조하세요.
 
-### ⌨️ Activity: Create your OctoAcme Project Management Hub Copilot Space
+### ⌨️ 활동: OctoAcme 프로젝트 관리 허브 Copilot Space 생성
 
-1. Navigate to GitHub Copilot Spaces https://github.com/copilot/spaces (ensure you have access to this feature)
-1. Click **Create Space** button
-1. Name your Space:
+1. GitHub Copilot Spaces https://github.com/copilot/spaces 으로 이동합니다 (이 기능에 대한 접근 권한이 있는지 확인하세요)
+1. **Create Space** 버튼을 클릭합니다
+1. Space 이름을 입력합니다:
 
    > ```text
    > OctoAcme Project Management Hub
    > ```
 
-1. Click **Create Space**
+1. **Create Space**를 클릭합니다
 
-   <img width="50%" alt="copilot-spaces-create-space" src="../images/copilot-spaces-create-space.png" />
+   <img width="50%" alt="copilot-spaces-create-space" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-create-space.png" />
 
-   Add a description:
+   설명을 추가합니다:
 
       > ```text
       > Centralizing and democratizing project management knowledge
       > for the OctoAcme organization
       > ```
 
-      <img width="50%" alt="copilot-spaces-description" src="../images/copilot-spaces-description.png" />
+      <img width="50%" alt="copilot-spaces-description" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-description.png" />
 
-### ⌨️ Activity: Add instructions to your Copilot Space
+### ⌨️ 활동: Copilot Space에 지침 추가
 
-1. In your newly created Copilot Space, look for the **Instructions** box and click in the **Instructions** box
+1. 새로 생성한 Copilot Space에서 **Instructions** 박스를 찾아 클릭합니다
 
-   <img width="50%" alt="copilot-spaces-instructions" src="../images/copilot-spaces-instructions.png" />
+   <img width="50%" alt="copilot-spaces-instructions" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-instructions.png" />
 
-1. Add the following instructions to provide context about the repository and its purpose
+1. 리포지토리와 그 목적에 대한 컨텍스트를 제공하기 위해 다음 지침을 추가합니다
 
    > ```markdown
    > ## Program process documents
@@ -72,35 +72,35 @@ To get started, you need access to Copilot Spaces and a GitHub Copilot plan with
    > - Stored in `.github/ISSUE_TEMPLATE/`
    > ```
 
-   It should look something like this when you're done:
+   완료하면 다음과 같이 보여야 합니다:
 
-   <img width="50%" alt="copilot-spaces-instructions-detail" src="../images/copilot-spaces-instructions-detail.png" />
+   <img width="50%" alt="copilot-spaces-instructions-detail" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/copilot-spaces-instructions-detail.png" />
 
-1. Click **Save**
+1. **Save**를 클릭합니다
 
-### ⌨️ Activity: Add your cloned repository as a source repository to your Copilot Space
+### ⌨️ 활동: 복제한 리포지토리를 Copilot Space의 소스 리포지토리로 추가
 
-1. In your newly created Copilot Space, look for the <img width="15%" alt="add-sources-button" src="../images/add-sources-button.png" /> button
-1. Click **Add files from repository**
-   - Copy and paste your GitHub repository for this exercise called out below.
-   - You can also type the name in the search and it will come up as well or copy/paste the name below.
+1. 새로 생성한 Copilot Space에서 <img width="15%" alt="add-sources-button" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-sources-button.png" /> 버튼을 찾습니다
+1. **Add files from repository**를 클릭합니다
+   - 아래에 표시된 이 실습용 GitHub 리포지토리를 복사하여 붙여넣습니다.
+   - 검색에 이름을 입력해도 되고, 아래 이름을 복사/붙여넣기 해도 됩니다.
 
      > ```text
      > {{full_repo_name}}
      > ```
 
-   - This gives Copilot access to the project management documentation and processes in the repository
+   - 이렇게 하면 Copilot이 리포지토리의 프로젝트 관리 문서와 프로세스에 접근할 수 있습니다
 
-1. Select the `docs` and the `.github/ISSUE_TEMPLATE` folders and click **Add**
-1. Verify the repository appears in your sources list
+1. `docs`와 `.github/ISSUE_TEMPLATE` 폴더를 선택하고 **Add**를 클릭합니다
+1. 소스 목록에 리포지토리가 나타나는지 확인합니다
 
-   <img width="30%" alt="add-sources" src="../images/add-sources.png" />
-   <img width="30%" alt="add-sources-repository" src="../images/add-sources-repository.png" />
-   <img width="30%" alt="add-sources-repository-files" src="../images/add-sources-repository-files.png" />
+   <img width="30%" alt="add-sources" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-sources.png" />
+   <img width="30%" alt="add-sources-repository" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-sources-repository.png" />
+   <img width="30%" alt="add-sources-repository-files" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/add-sources-repository-files.png" />
 
-### ⌨️ Activity: Create an issue in the repository for a README for OctoAcme Project Management Docs
+### ⌨️ 활동: OctoAcme 프로젝트 관리 문서용 README 이슈 생성
 
-- In the conversation interface for Copilot, prompt the following:
+- Copilot 대화 인터페이스에서 다음을 프롬프트합니다:
 
   > ![Static Badge](https://img.shields.io/badge/-Prompt-text?style=social&logo=github%20copilot)
   >
@@ -114,28 +114,28 @@ To get started, you need access to Copilot Spaces and a GitHub Copilot plan with
   >  - Fill in the other fields
   > ```
 
-You can then add this issue to your repository by clicking the **Create** button.
+**Create** 버튼을 클릭하여 이 이슈를 리포지토리에 추가할 수 있습니다.
 
 <details>
-<summary> 📷 Show screenshot of the issue draft</summary>
+<summary> 📷 이슈 초안 스크린샷 보기</summary>
 
-<img width="50%" alt="readme-issue-drafted" src="../images/readme-issue-drafted.png" />
+<img width="50%" alt="readme-issue-drafted" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/readme-issue-drafted.png" />
 
 </details>
-You can copy or open the link in a new tab to see the newly created issue
+링크를 복사하거나 새 탭에서 열어 새로 생성된 이슈를 확인할 수 있습니다
 
 <details>
-<summary> 📷 Show screenshot of the created issue</summary>
+<summary> 📷 생성된 이슈 스크린샷 보기</summary>
 
-<img width="50%" alt="readme-issue-created" src="../images/readme-issue-created.png" />
+<img width="50%" alt="readme-issue-created" src="https://raw.githubusercontent.com/skills-kr/scale-institutional-knowledge-using-copilot-spaces/main/.github/images/readme-issue-created.png" />
 
 </details>
 
 <details>
-<summary>Having trouble? 🤷</summary>
+<summary>문제가 있나요? 🤷</summary>
 
-- Make sure you have access to GitHub Copilot Spaces and that your repository is added as a source
-- The repository should be publicly accessible for Copilot to index it
-- Repository indexing can take seconds to minutes depending on size
+- GitHub Copilot Spaces에 대한 접근 권한이 있고 리포지토리가 소스로 추가되었는지 확인하세요
+- Copilot이 인덱싱할 수 있도록 리포지토리에 공개적으로 접근 가능해야 합니다
+- 리포지토리 인덱싱은 크기에 따라 몇 초에서 몇 분까지 걸릴 수 있습니다
 
 </details>
